@@ -84,3 +84,18 @@ li{
     color: #ff1a1a;
     background: transparent;
 }
+
+.counter-badge {
+    text-align: center;
+    background-color: #0f4c81;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    width: fit-content;
+    margin: 0 auto 20px auto;
+}
+
+.border-watching { border-left: 6px solid #2ecc71 !important; }   
+.border-completed { border-left: 6px solid #3498db !important; } 
+.border-plan { border-left: 6px solid #f1c40f !important; }     
